@@ -1,0 +1,44 @@
+# Bỏ qua các thư mục sinh ra tự động bởi Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Bỏ qua các file bộ nhớ tạm và file rác
+MemoryCaptures/
+/[Aa]ssets/AssetStoreTools*
+
+# Bỏ qua các file cấu hình của Visual Studio / Code Editor
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Bỏ qua các file meta của những file bị bỏ qua ở trên
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Bỏ qua báo cáo lỗi (Crash reports)
+sysinfo.txt
+
+# Bỏ qua các file hệ điều hành (nếu dùng Mac hoặc Windows)
+.DS_Store
+Thumbs.db
